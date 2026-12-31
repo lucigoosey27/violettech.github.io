@@ -276,8 +276,7 @@ a:hover { text-decoration-color: currentColor; }
 
 /* ===== Footer ===== */
 .site-footer { position: relative; z-index: 2; background: var(--green); color: var(--cream); padding-block: .75rem; }
-.site-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
-.footer-name { font-family: var(--head); text-transform: lowercase; font-size: 1.6rem; line-height: 1; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 1rem 2rem; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
 .footer-links a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; color: var(--green-ant); text-decoration-color: transparent; }
 .footer-links a:hover { text-decoration-color: currentColor; }
@@ -297,7 +296,7 @@ a:hover { text-decoration-color: currentColor; }
     .name-mark { font-size: 1.45rem; }
     .bubble { padding: .5rem .55rem; font-size: .95rem; }
     .site-footer { padding-block: .25rem; }
-    .footer-name { display: none; }
     .site-footer .wrap { justify-content: center; }
     .footer-links { gap: 0 1.25rem; }
 }
+.rg-logo-link { display: block; width: fit-content; }
