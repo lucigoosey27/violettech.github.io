@@ -3,66 +3,79 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Lucille Violet | Software Engineer &amp; Game Developer</title>
-    <meta name="description" content="Portfolio of Lucille Violet, a software engineer and game developer. Games built in Unity, including Tiny Conquerors, The Tavern of Fates and (B)an(K)alogue." />
+    <title>Lucille Violet | Game Developer &amp; Software Engineer</title>
+    <meta name="description" content="Lucille Violet is a game developer and software engineer in Sydney, and the creator of Tiny Conquerors, a strategy game about backyard bugs from their studio, Rubbish Games." />
+    <!-- Link previews (shared links need absolute addresses) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lucille Violet | Game Developer &amp; Software Engineer" />
+    <meta property="og:description" content="Creator of Tiny Conquerors, a strategy game about backyard bugs. Games, code and the story of how it grew." />
+    <meta property="og:url" content="https://lucigoosey27.github.io/violettech.github.io/" />
+    <meta property="og:image" content="https://lucigoosey27.github.io/violettech.github.io/Photos/tinyconquerors.png" />
+    <meta property="og:image:alt" content="Tiny Conquerors cover art: a blue low-poly ant with a spear and shield" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
-<!-- Pastel letter background -->
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Letter background -->
 <div id="letterglitch-container" aria-hidden="true">
     <canvas id="letterglitch"></canvas>
 </div>
 
-<!-- Bubble buttons -->
-<header class="bubble-nav">
-    <button class="cursor-target bubble" data-section="about">About</button>
-    <button class="cursor-target bubble" data-section="projects">Projects</button>
+<header class="site-header">
+    <div class="wrap">
+        <a class="name-mark cursor-target" href="#about">Lucille Violet</a>
+        <nav class="site-nav" aria-label="Sections">
+            <button type="button" class="bubble cursor-target" data-section="about">About</button>
+            <button type="button" class="bubble cursor-target" data-section="projects">Projects</button>
+        </nav>
+    </div>
 </header>
 
 <!-- Section content -->
-<main class="content-panel">
+<main class="content-panel" id="main">
 
     <section id="section-about" class="section">
-        <div class="about-blob blob-1"></div>
-        <div class="about-blob blob-2"></div>
-        <div class="about-blob blob-3"></div>
-        <div class="about-blob blob-4"></div>
         <div class="section-inner about-inner">
 
             <div class="about-header">
                 <h2 class="section-title">Lucille Violet <span class="pronouns">(They/Them)</span></h2>
-                <p class="about-tagline">Software Engineer &nbsp;·&nbsp; Game Developer &nbsp;·&nbsp; Creative Technologist</p>
+                <p class="about-tagline">Game Developer &nbsp;·&nbsp; Software Engineer &nbsp;·&nbsp; Founder of Rubbish Games</p>
             </div>
 
             <div class="about-body">
                 <div class="about-bio">
-                    <p>Hi! I'm Lucille, a 25-year-old software engineer and game developer born in New Zealand, raised in Singapore, and now living in Sydney, Australia.</p>
+                    <p>Hi! I'm Lucille, a game developer and software engineer in Sydney. I was born in New Zealand and raised in Singapore.</p>
 
-                    <p>Tech has been a constant thread throughout my life. Growing up across different countries gave me a broad perspective, and an early fascination with how things are built digitally never really left. I've always been drawn to the intersection of logic and creativity: that sweet spot where a well-crafted system meets an experience that genuinely moves people. Game development, for me, is exactly that: a discipline that demands rigorous engineering thinking while leaving room for storytelling, design, and artistry.</p>
+                    <p>I'm the creator of <strong>Tiny Conquerors</strong>, a strategy game about backyard bugs. It began in January 2026 as coloured cubes and capsules, coded by hand. Today it has a 24-mission story campaign, and its beta is on sale on itch.io under my studio, Rubbish Games.</p>
 
-                    <p>Over the course of my degree and collaborative projects, I've built games from the ground up with small teams, written gameplay and AI systems from scratch, and developed a real love for the craft of programming, particularly in C# and Unity, where I've spent the most time. I'm drawn to the challenge of designing systems that feel intuitive for players while remaining clean and maintainable under the hood.</p>
+                    <p>I like the spot where logic meets creativity: building systems that feel natural to players and stay clean underneath. Most of my work is in C# and Unity.</p>
 
-                    <p>I also keep a close eye on the rapidly evolving world of AI, from large language models to AI agents and the broader implications of where the technology is heading. It's an area I find genuinely exciting, and staying current with it feels less like homework and more like keeping up with something I care about.</p>
+                    <p>I also work hands-on with AI agents. On Tiny Conquerors I run a team of them, each with its own job, and I design, direct and judge what goes into the game.</p>
 
-                    <p>Outside of all that, I have a soft spot for the meticulous world of LaTeX and enjoy exploring web technologies to keep my skills sharp across the stack. Whether it's a canvas-animated portfolio or a Victorian banking sim, I bring the same curiosity and care to whatever I'm building.</p>
+                    <p>Outside of that, I have a soft spot for LaTeX and for making websites a little more fun than they need to be.</p>
+
+                    <div class="project-links about-links">
+                        <a href="#projects" class="link-btn cursor-target">
+                            <i class="fas fa-gamepad" aria-hidden="true"></i> See Tiny Conquerors
+                        </a>
+                        <a href="mailto:vlucille0@gmail.com" class="link-btn link-btn-ghost cursor-target">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> Get in touch
+                        </a>
+                    </div>
                 </div>
 
                 <div class="about-sidebar">
                     <div class="about-card">
                         <h3 class="about-card-title">Skills</h3>
                         <ul class="about-skills-list">
-                            <li>C#</li>
-                            <li>Unity</li>
-                            <li>Unreal Engine</li>
-                            <li>Python</li>
-                            <li>SQL</li>
-                            <li>Docker</li>
-                            <li>Agentic AI &amp; Workflows</li>
-                            <li>JavaScript</li>
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li>LaTeX <span class="skill-note">✦ special interest</span></li>
+                            <li><span class="skill-group">Games</span> Unity, C#, Unreal Engine</li>
+                            <li><span class="skill-group">Software</span> Python, SQL, Docker</li>
+                            <li><span class="skill-group">Web</span> JavaScript, HTML, CSS</li>
+                            <li><span class="skill-group">AI</span> Agentic AI &amp; Workflows</li>
+                            <li><span class="skill-group">Special interest</span> LaTeX <span class="skill-note">✦</span></li>
                         </ul>
                     </div>
                 </div>
@@ -77,18 +90,67 @@
             <img src="Photos/tinyconquerors.png" alt="Tiny Conquerors cover art: a blue low-poly ant with an acorn-cap helmet, spear and wooden shield, standing in front of its colony" class="project-thumb">
             <div class="project-featured-body">
                 <h3>Tiny Conquerors</h3>
-                <p><strong><i class="fas fa-trophy" aria-hidden="true"></i> Winner of the Technical Excellence Award at the UTS Student Games Showcase</strong></p>
-                <p>A low-poly real-time strategy game about bugs, played at the scale of a garden. Gather twigs, leaves and breadcrumbs, advance your colony through four ages, and command an army of roaches, bees, scorpions and more. Play a story campaign or skirmish against the computer on seven maps. Built in Unity and in development by Rubbish Games.</p>
+                <p class="project-role">Creator, designer and director &nbsp;·&nbsp; January 2026 to now</p>
+                <p class="built"><strong>What I coded myself:</strong> the foundations. The Unity ECS/DOTS setup, the first data system and RTS engine, and how units, resources and buildings are set up.</p>
+                <p>A low-poly strategy game about bugs, played at the scale of a backyard. Gather twigs, leaves and breadcrumbs, grow your colony through four ages, and lead an army of roaches, bees, scorpions and more.</p>
+                <ul class="facts" aria-label="Facts">
+                    <li><strong>24</strong> missions</li>
+                    <li><strong>3</strong> books</li>
+                    <li><strong>9</strong> skirmish maps</li>
+                    <li><strong>Free</strong> demo</li>
+                </ul>
                 <div class="tags">
                     <span class="tag">Unity</span>
+                    <span class="tag">C#</span>
+                    <span class="tag">ECS</span>
                     <span class="tag">Real-Time Strategy</span>
-                    <span class="tag">Base Building</span>
+                    <span class="tag">Blender</span>
                 </div>
                 <div class="project-links">
                     <a href="https://rubbishgamesstudio.itch.io/tiny-conquerors" target="_blank" rel="noopener" class="link-btn cursor-target">
-                        <i class="fas fa-gamepad"></i> View on itch.io
+                        <i class="fas fa-gamepad" aria-hidden="true"></i> Buy it or try the free demo (itch.io)
                     </a>
                 </div>
+            </div>
+
+            <div class="tc-story">
+                <h4 class="tc-heading">How it grew</h4>
+                <div class="tc-compare">
+                    <figure>
+                        <img src="Photos/tc-january-2026.jpg" alt="The January 2026 test build: orange cubes for buildings and green capsules for soldiers on a flat green field, with a plain resource panel" width="800" height="387" loading="lazy">
+                        <figcaption>January 2026</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="Photos/tc-now.jpg" alt="Tiny Conquerors today: two low-poly bug armies meet beside a winding stream, with the game's full interface and minimap" width="800" height="450" loading="lazy">
+                        <figcaption>December 2026</figcaption>
+                    </figure>
+                </div>
+
+                <ol class="tc-steps">
+                    <li>
+                        <h5>January to October 2026: solo</h5>
+                        <p>I designed the game and coded the first versions by hand, starting with cubes for buildings and capsules for soldiers.</p>
+                    </li>
+                    <li>
+                        <h5>October to November 2026: a student team of five</h5>
+                        <p>I was lead programmer and project manager. The student version won the <strong><i class="fas fa-trophy" aria-hidden="true"></i> Technical Excellence Award</strong> at the UTS Student Games Showcase.</p>
+                        <div class="team-links">
+                            <span class="team-label">The student version's team</span>
+                            <ul class="team-list">
+                                <li><span class="team-name">Lucille Violet</span> <span class="team-role">Lead Programmer and Project Manager</span></li>
+                                <li><span class="team-name">Sonya Lam</span> <span class="team-role">2D Art</span></li>
+                                <li><span class="team-name">William Salvo</span> <span class="team-role">3D Models</span></li>
+                                <li><span class="team-name">Luaay Naboulsi</span> <span class="team-role">3D Models</span></li>
+                                <li><span class="team-name">Santiago Valencia</span> <span class="team-role">Programmer</span></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <h5>December 2026 to now: Rubbish Games</h5>
+                        <img class="rg-logo" src="Photos/rubbish-games-logo.svg" alt="Rubbish Games" width="160" height="70">
+                        <p>I founded and started my own studio, Rubbish Games, to make and publish Tiny Conquerors. I design and direct the game, and build it with Claude, an AI assistant. The game went on sale on itch.io in December.</p>
+                    </li>
+                </ol>
             </div>
         </article>
 
@@ -98,9 +160,10 @@
 
             <!-- Project – Tavern of Fates -->
             <div class="project-card">
-                <img src="Photos/tavernoffates.png" alt="The Tavern of Fates Thumbnail" class="project-thumb">
+                <img src="Photos/tavernoffates.jpg" alt="The Tavern of Fates Thumbnail" class="project-thumb" loading="lazy">
                 <h3>The Tavern of Fates</h3>
                 <p>A deck-driven roguelike where you wager your lifespan to bend fate through tarot cards, dice rolls, and branching choices. Built in Unity to explore strategy and narrative systems.</p>
+                <p class="built"><strong>What I built:</strong> the dice-rolling system, the game board and how you move around it. The dice roll with ragdoll physics, and some careful maths makes sure the face they land on matches the result the code has already decided. The board, a circle of life, is built entirely in code, its shape drawn from mathematical equations rather than an image.</p>
                 <div class="tags">
                     <span class="tag">Unity</span>
                     <span class="tag">Roguelike</span>
@@ -133,9 +196,10 @@
 
             <!-- Project – (B)an(K)alogue -->
             <div class="project-card">
-                <img src="Photos/bankalogue.png" alt="(B)an(K)alogue Thumbnail" class="project-thumb">
+                <img src="Photos/bankalogue.jpg" alt="(B)an(K)alogue Thumbnail" class="project-thumb" loading="lazy">
                 <h3>(B)an(K)alogue</h3>
                 <p>A Victorian-era banking sim focused on note-taking, deposits/withdrawals, and serving customers under time pressure. Built in Unity to explore systems-driven gameplay.</p>
+                <p class="built"><strong>What I built:</strong> the note-taking system. You draw on notes, save them, switch between them and move them around the desk. Drawing on the notes was by far the hardest mechanic to get right.</p>
                 <div class="tags">
                     <span class="tag">Unity</span>
                     <span class="tag">Simulator</span>
@@ -168,9 +232,10 @@
 
             <!-- Project – Trainsformer: The Western Track -->
             <div class="project-card">
-                <img src="Photos/trainsformers.png" alt="Trainsformer: The Western Track Thumbnail" class="project-thumb">
+                <img src="Photos/trainsformers.jpg" alt="Trainsformer: The Western Track Thumbnail" class="project-thumb" loading="lazy">
                 <h3>Trainsformer: The Western Track</h3>
                 <p>A turn-based JRPG prototype where you outthink adaptive machine enemies using move types, timing, and strategy. Built in Unity to explore AI-driven combat systems and player counter-play.</p>
+                <p class="built"><strong>What I built:</strong> the enemy AI, using single-layer perceptrons (a simple kind of neural network).</p>
                 <div class="tags">
                     <span class="tag">Unity</span>
                     <span class="tag">Turn-Based</span>
@@ -219,45 +284,15 @@
 
 </main>
 
-<!-- Footer Socials -->
-<footer class="footer">
-    <nav class="icon-btns" aria-label="Social links">
-        <a class="icon-btn cursor-target" href="https://github.com/lucigoosey27" target="_blank" rel="me noopener noreferrer" aria-label="GitHub">
-            <span class="icon-btn__back grad-lilac"></span>
-            <span class="icon-btn__front">
-          <span class="icon-btn__icon" aria-hidden="true">
-            <!-- GitHub SVG -->
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
-              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.85 10.93.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.19.69-3.86-1.54-3.86-1.54-.53-1.35-1.29-1.71-1.29-1.71-1.06-.73.08-.72.08-.72 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.39.97.1-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18.92-.26 1.9-.39 2.88-.39s1.96.13 2.88.39c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.43-2.68 5.4-5.24 5.68.42.36.79 1.08.79 2.17 0 1.57-.01 2.83-.01 3.21 0 .3.21.67.8.55C20.71 21.4 24 17.09 24 12 24 5.65 18.85.5 12 .5z"/>
-            </svg>
-          </span>
-        </span>
-        </a>
-
-        <a class="icon-btn cursor-target" href="mailto:vlucille0@gmail.com" aria-label="Email">
-            <span class="icon-btn__back grad-pink"></span>
-            <span class="icon-btn__front">
-          <span class="icon-btn__icon" aria-hidden="true">
-            <!-- Email SVG -->
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
-              <path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
-            </svg>
-          </span>
-        </span>
-        </a>
-
-        <a class="icon-btn cursor-target" href="https://www.linkedin.com/in/lucille-violet-167156280/" target="_blank" rel="me noopener noreferrer" aria-label="LinkedIn">
-            <span class="icon-btn__back grad-babyblue"></span>
-            <span class="icon-btn__front">
-          <span class="icon-btn__icon" aria-hidden="true">
-            <!-- LinkedIn SVG -->
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
-              <path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.83v2.11h.05c.53-1 1.84-2.06 3.78-2.06 4.04 0 4.79 2.66 4.79 6.12V24h-4v-6.91c0-1.65-.03-3.78-2.3-3.78-2.3 0-2.65 1.79-2.65 3.66V24h-4V8.5z"/>
-            </svg>
-          </span>
-        </span>
-        </a>
-    </nav>
+<footer class="site-footer">
+    <div class="wrap">
+        <p class="footer-name">Lucille Violet</p>
+        <ul class="footer-links">
+            <li><a class="cursor-target" href="https://github.com/lucigoosey27" target="_blank" rel="me noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+            <li><a class="cursor-target" href="mailto:vlucille0@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a></li>
+            <li><a class="cursor-target" href="https://www.linkedin.com/in/lucille-violet-167156280/" target="_blank" rel="me noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+        </ul>
+    </div>
 </footer>
 
 <!-- Target cursor container -->

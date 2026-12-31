@@ -1,6 +1,6 @@
 // ========== Pastel LetterGlitch Background (non-converging colors) ==========
 (function(){
-    const glitchColors = ['#f8a5c2', '#c8a2f4', '#a5d8f8']; // baby pink, lilac, baby blue
+    const glitchColors = ['#d2bfef', '#beeaed', '#beedc8']; // Rubbish Games lilac, sky and green ant
     const glitchSpeed = 50; // ms
     const smooth = true;
 
@@ -112,7 +112,7 @@
         // spin timeline
         function createSpin() {
             if (spinTl) spinTl.kill();
-            spinTl = gsap.timeline({ repeat:-1 })
+            spinTl = gsap.timeline({ repeat:-1, paused: reduceMotion.matches }) // reduced motion: cursor stays still
                 .to(cursor, { rotation: '+=360', duration: 2, ease:'none' });
         }
         createSpin();
@@ -204,6 +204,7 @@
             });
 
             // resume spin after delay
+            if (reduceMotion.matches) return;
             resumeTimeout = setTimeout(()=> {
                 const rot = gsap.getProperty(cursor,'rotation') % 360;
                 spinTl.kill();
