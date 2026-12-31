@@ -153,6 +153,8 @@ a:hover { text-decoration-color: currentColor; }
 .about-body { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 2.5rem; align-items: start; }
 .about-bio p { margin-bottom: 1rem; max-width: 68ch; }
 .about-links { margin-top: 1.5rem; }
+.about-sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+.about-photo { display: block; width: calc(100% - 2 * var(--px)); height: auto; margin: var(--px); box-shadow: var(--pixel-outline); }
 .about-card { background: var(--sky); padding: 1.25rem 1.4rem; }
 .about-card-title { font-size: 1rem; margin-bottom: .9rem; }
 .about-skills-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
