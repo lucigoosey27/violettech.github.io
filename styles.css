@@ -160,6 +160,13 @@ a:hover { text-decoration-color: currentColor; }
 .about-skills-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
 .skill-group { display: block; font-size: 1rem; }
 .skill-note { color: var(--green); }
+/* Desktop: photo and skills start at the top of the card, beside the name, so there's no gap under the bio */
+@media (min-width: 761px) {
+    .about-inner { display: grid; grid-template-columns: minmax(0, 1fr) 270px; grid-template-rows: auto 1fr; column-gap: 2.5rem; align-items: start; }
+    .about-body { display: contents; }
+    .about-header, .about-bio { grid-column: 1; }
+    .about-sidebar { grid-column: 2; grid-row: 1 / span 2; }
+}
 @media (max-width: 760px) {
     .about-body { grid-template-columns: minmax(0, 1fr); }
 }
